@@ -6,7 +6,7 @@ Implement a simple custom editor with the below requirements.
 
 ### Toolbar
 * The test purpose custom WYSIWYG editor should have simple toolbar which consist of only 2 buttons as below.
-![custom toolbar](https://github.com/edvinsalo35/Code-Challenge-Frontend-Scan/raw/master/image/custom-toolbar.png)
+![custom toolbar](https://raw.githubusercontent.com/mudroljub/utils/master/assets/image-upload.png)
 
 * toolbar buttons should have tooltip which shows the simple brief functionalities of them.
 
