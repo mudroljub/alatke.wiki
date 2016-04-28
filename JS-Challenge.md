@@ -6,14 +6,14 @@ Implement a simple custom editor with the below requirements.
 
 ### Toolbar
 * The test purpose custom WYSIWYG editor should have simple toolbar which consist of only 2 buttons as below.
-![custom toolbar](https://raw.githubusercontent.com/mudroljub/utils/master/assets/image-upload.png)
+![custom toolbar](https://raw.githubusercontent.com/mudroljub/utils/master/assets/toolbar.png)
 
 * toolbar buttons should have tooltip which shows the simple brief functionalities of them.
 
 ### Simple Image Editor
 
 * When user click image button on toolbar, it opens the image insertion dialog as below.
-![image modal](https://github.com/edvinsalo35/Code-Challenge-Frontend-Scan/raw/master/image/image-modal.png)
+![image modal](https://raw.githubusercontent.com/mudroljub/utils/master/assets/image-upload.png)
 
 * User must be able to insert image by drag-n-drop or by clicking upload button.
 * If you mouse right-click on image, the popup menu appears which contain delete, move items.
